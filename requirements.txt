@@ -1,0 +1,10 @@
+jupyter
+matplotlib
+numpy
+pandas
+plotly
+pyspark
+scikit-learn
+statsmodels
+tensorflow
+textblob
